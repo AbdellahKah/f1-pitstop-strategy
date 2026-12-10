@@ -101,3 +101,13 @@ python train_ensemble.py
 This will produce:
 - `oof_predictions.csv`: Out-of-fold predictions for validation.
 - `submission.csv`: Final test predictions formatted for Kaggle (shape `(188165, 2)` with columns `id` and `PitNextLap`).
+
+## Model evaluation
+
+The reported ROC-AUC of 0.952266 is an out-of-fold cross-validation result.
+
+It should not be interpreted as an independently verified production performance metric.
+
+The repository demonstrates domain-specific feature engineering, fold-aware data augmentation and gradient boosting ensemble construction.
+
+Reproduction requires the original competition datasets and the documented augmentation dataset.
